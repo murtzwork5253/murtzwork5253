@@ -30,6 +30,7 @@ Right now, I'm working at Matrix Software Solutions while pursuing my MCA at Jai
 
 - **Email:** murtazaworkspace@gmail.com
 - **LinkedIn:** [linkedin.com/in/murtaza-lakdawala](https://linkedin.com/in/murtaza-lakdawala)
+- **Portfolio** [murtazalakdawala.netlify.app](https://murtazalakdawala.netlify.app)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/murtz._.18) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/murtaza-lakdawala) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:murtazaworkspace@gmail.com) 
